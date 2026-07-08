@@ -159,3 +159,10 @@
 - Todas las tareas mantienen formato checklist con ID secuencial, [P] cuando aplica y [USx] en fases de historia.
 - Cada tarea incluye objetivo concreto, archivos probables, criterio de terminado y validacion manual minima.
 - Se evita sobre-ingenieria: cobertura automatizada minima de alto riesgo + QA manual guiada por checklist.
+
+## Phase 7: Convergence
+
+- [ ] T022 Enforce valid-record gating in status engine (Completed only when today's entry remains valid after hydration) per FR-008, US1/AC1 (partial) | Dep: none
+- [ ] T023 Remove or hard-disable the non-requested clear-today action from MVP flow to preserve strict lock behavior in demos per Scope Guard, FR-014 (unrequested) | Dep: T022
+- [ ] T024 Execute and document strict cutoff-boundary verification matrix (before/equal/after cutoff with no entry) in quickstart evidence to close acceptance gap per SC-002, US2/AC1-AC2 (missing) | Dep: T022
+- [ ] T025 Execute and document SC closure run for SC-001..SC-005 with pass/fail evidence and demo notes per SC-001, SC-003, SC-004, SC-005 (missing) | Dep: T023,T024
